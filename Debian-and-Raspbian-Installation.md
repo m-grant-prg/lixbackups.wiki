@@ -5,7 +5,7 @@ Bintray will contain packages for the latest stable version of Debian and Raspbi
 # To setup the OpenSUSE Build Service repository
 * Please follow the the following link
 
-	https://software.opensuse.org//download.html?project=home%3Am-grant-prg&package=txt2manwrap
+	https://software.opensuse.org//download.html?project=home%3Am-grant-prg&package=lixbackups
 * Select 'Debian'
 * Select 'Add repository and install manually'
 * Follow the instructions given choosing between Debian and Raspbian.
