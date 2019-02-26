@@ -17,6 +17,24 @@ To add this PPA to your system please type the following:-
 To install this package please type the following:-
 * sudo apt-get update
 * sudo apt-get install lixbackups
+* Shares must be set up as needed.
+* After only the initial installation run setup.sh from the $pkglibexecdir directory.
+
+	To find the script location on your system:-
+
+	type 'find / -path */lixbackups/setup.sh 2>/dev/null'.
+
+	Typically $pkglibexecdir is something like /usr/lib/x86_64-linux-gnu/PACKAGE so as root or sudo you would:-
+
+	type '/usr/lib/x86_64-linux-gnu/lixbackups/setup.sh'.
+
+	Answer the prompts from the setup script.
+
+	Subsequent to the initial installation, config files can only be modified with an editor, setup.sh will not work.
+
+* Edit the '.files' and '.exclude' files as required.
+
+	These files are located in the $sysconfdir/lixbackups directory.
 
 To uninstall this package at any time please type:-
 * sudo apt-get remove lixbackups
@@ -28,3 +46,21 @@ To uninstall this package at any time please type:-
 * Select 'Ubuntu'
 * Select 'Add repository and install manually'
 * Follow the instructions given.
+* Shares must be set up as needed.
+* After only the initial installation run setup.sh from the $pkglibexecdir directory.
+
+	To find the script location on your system:-
+
+	type 'find / -path */lixbackups/setup.sh 2>/dev/null'.
+
+	Typically $pkglibexecdir is something like /usr/lib/x86_64-linux-gnu/PACKAGE so as root or sudo you would:-
+
+	type '/usr/lib/x86_64-linux-gnu/lixbackups/setup.sh'.
+
+	Answer the prompts from the setup script.
+
+	Subsequent to the initial installation, config files can only be modified with an editor, setup.sh will not work.
+
+* Edit the '.files' and '.exclude' files as required.
+
+	These files are located in the $sysconfdir/lixbackups directory.
