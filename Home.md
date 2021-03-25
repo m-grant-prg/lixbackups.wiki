@@ -99,3 +99,8 @@ bckseldaily.exclude - As for bckweekly.exclude but for the daily selective backu
 A log called lixbackups.log in /var/log contains a log of backup runs.
 
 A file is placed in the logrotate.d directory to manage rotation of these log files.
+
+Blog
+----
+Occasionally useful blogs about my projects and development and packaging environments can be found at:
+https://swbitsnpieces.blogspot.com
