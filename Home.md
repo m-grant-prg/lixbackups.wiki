@@ -103,4 +103,4 @@ A file is placed in the logrotate.d directory to manage rotation of these log fi
 Blog
 ----
 Occasionally useful blogs about my projects and development and packaging environments can be found at:
-https://swbitsnpieces.blogspot.com
+[https://techmiscellany.tech.blog/](https://techmiscellany.tech.blog/)
